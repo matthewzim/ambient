@@ -1,3 +1,5 @@
+const BASE_PATH = "/ambient";
+
 export type Environment = "train" | "plane" | "cafe";
 
 export interface Route {
@@ -20,18 +22,18 @@ export const scenes: Scene[] = [
     id: "train",
     label: "Train",
     icon: "🚂",
-    audio: "/audio/train.mp3",
+    audio: `${BASE_PATH}/audio/train.mp3`,
     frame: "train",
     routes: [
       {
         id: "swiss-alps",
         name: "Swiss Alps",
-        video: "/videos/train-swiss-alps.mp4",
+        video: `${BASE_PATH}/videos/train-swiss-alps.mp4`,
       },
       {
         id: "tokyo-kyoto",
         name: "Tokyo → Kyoto",
-        video: "/videos/train-tokyo-kyoto.mp4",
+        video: `${BASE_PATH}/videos/train-tokyo-kyoto.mp4`,
       },
     ],
   },
@@ -39,18 +41,18 @@ export const scenes: Scene[] = [
     id: "plane",
     label: "Plane",
     icon: "✈️",
-    audio: "/audio/plane.mp3",
+    audio: `${BASE_PATH}/audio/plane.mp3`,
     frame: "plane",
     routes: [
       {
         id: "cloud-cruise",
         name: "Cloud Cruise",
-        video: "/videos/plane-cloud-cruise.mp4",
+        video: `${BASE_PATH}/videos/plane-cloud-cruise.mp4`,
       },
       {
         id: "sunset-flight",
         name: "Sunset Flight",
-        video: "/videos/plane-sunset-flight.mp4",
+        video: `${BASE_PATH}/videos/plane-sunset-flight.mp4`,
       },
     ],
   },
@@ -58,18 +60,18 @@ export const scenes: Scene[] = [
     id: "cafe",
     label: "Cafe",
     icon: "☕",
-    audio: "/audio/cafe.mp3",
+    audio: `${BASE_PATH}/audio/cafe.mp3`,
     frame: "cafe",
     routes: [
       {
         id: "paris-street",
         name: "Paris Street",
-        video: "/videos/cafe-paris-street.mp4",
+        video: `${BASE_PATH}/videos/cafe-paris-street.mp4`,
       },
       {
         id: "tokyo-cafe",
         name: "Tokyo Cafe",
-        video: "/videos/cafe-tokyo-cafe.mp4",
+        video: `${BASE_PATH}/videos/cafe-tokyo-cafe.mp4`,
       },
     ],
   },
